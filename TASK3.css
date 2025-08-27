@@ -1,0 +1,70 @@
+input {
+    margin: 10px 0;
+    width: 100%;
+    padding:0 10%;
+    font-size: 22px;
+    height: 30px;
+    border: 0;
+    padding-left: 25px;
+    background-color: rgb(203, 214, 214);
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+.submit{
+     background-color: rgb(16, 107, 181); 
+     width: 40%;
+     margin: 10px 30px;
+     border-radius: 35px;
+     border: 0;
+     cursor: pointer;
+     text-align: center;
+}
+
+.containerright
+{
+    vertical-align: top;
+    display: inline-block;
+    width: 40%;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: azure;
+    color: black;
+    padding: 0 50px;
+}
+
+.containerright h1{
+    text-align: center;
+    font-weight: 800;
+}
+.containerleft{
+    background-color: rgb(135, 178, 234);
+    color: azure;
+    display: inline-block;
+     width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+    vertical-align: top;
+    text-align: center;
+padding: 10% 8%;
+
+}
+.container{
+    width: 90%;
+    height: 90vh;
+    margin: 5vh 5%;
+    background-color: blueviolet;
+    padding: 5%;
+    box-sizing: border-box;
+}
+.message{
+     margin: 10px 0;
+    width: 100%;
+    padding:0 10%;
+    font-size: 22px;
+    height: 40px;
+    border: 0;
+    padding-left: 25px;
+    background-color: rgb(203, 214, 214);
+    box-sizing: border-box;
+    border-radius: 15px;
+}
